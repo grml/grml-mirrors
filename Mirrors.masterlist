@@ -238,3 +238,14 @@ Maintainer: oloke <mirror@oloke.xyz>
 Country: JP Japan
 Location: Tokyo
 IPv6: no
+
+Site: dtw-mirror.rackgenius.com
+Type: Secondary
+Grml-http: grml/
+Grml-https: grml/
+Grml-rsync: grml/
+Maintainer: RackGenius NOC <noc@rackgenius.com>
+Country: US United States of America
+Location: Detroit, Michigan, 123Net DC1
+Sponsor: RackGenius https://rackgenius.com/
+IPv6: yes
